@@ -13,8 +13,10 @@
       * time-agnostic 
       * approximation algorithms (top-N, streaming k-means) _process-time based and some delays implicitly occurs_
       * windowing
-          * process-time windowing (outage detection
-          * event-time windowing
+          * process-time windowing vs event-time windowing
+          * fixed-size or session
+
+       <br>The result may be windowing into session windows by event-time
 
 
 
