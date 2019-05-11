@@ -1,7 +1,7 @@
 **2-critical things to consider**
 
-   * Correctness 
-   * Timing (unbounded, unordered, varying event-time skew)
+   * Correctness (_regarding the context_)
+   * Timing (_unbounded, unordered, varying event-time skew is inevitable_)
       * **Event-Time** vs Process-Time
 
 **Data processing patterns**
@@ -13,7 +13,8 @@
       * time-agnostic 
       * approximation algorithms (top-N, streaming k-means) _process-time based and some delays implicitly occurs_
       * windowing
+          * process-time windowing (outage detection
           * event-time windowing
-          * process-time windowing
+
 
 
