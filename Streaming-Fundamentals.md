@@ -12,7 +12,8 @@
       * Streaming: _problems additional to unbounded data, you should consider also, unordered data and varying event-time skew_
          * time-agnostic 
          * approximation algorithms (top-N, streaming k-means) _process-time based and some delays implicitly occurs_
-         * event-time windowing
-         * process-time windowing
+         * windowing
+             * event-time windowing
+             * process-time windowing
 
 
