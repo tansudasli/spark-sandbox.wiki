@@ -14,3 +14,4 @@
 ### definitions
 * stream: element view of dataset overtime
 * micro-batch streaming: uses repeated executions of a batch processing engine to process unbounded data
+* tupple-based windowing: windows whose sizes are counted in numbers of elements (esp. in sql based systems)
